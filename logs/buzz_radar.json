@@ -5,12 +5,12 @@
     "display_title": "[MV] ABM - '鬼帰・カンガンスルレ' (feat. 音街ウナ、重音テト、GUMI) (cCpBqHKPh-E)",
     "channel_title": "AnythingBecomeMoe",
     "vocals": "重音テト|GUMI|音街ウナ",
-    "mr": 1.0,
-    "views_inc_24h": 745064,
-    "likes_inc_24h": 10348,
+    "mr": 1.05,
+    "views_inc_24h": 780071,
+    "likes_inc_24h": 9815,
     "lrm_score": 0.45,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "9gClr-2v-9g",
@@ -18,12 +18,12 @@
     "display_title": "ぴーなた-何にもできない！！！feat.重音テト (9gClr-2v-9g)",
     "channel_title": "ぴーなた",
     "vocals": "重音テト",
-    "mr": 1.04,
-    "views_inc_24h": 134212,
-    "likes_inc_24h": 1619,
-    "lrm_score": 0.27,
+    "mr": 0.95,
+    "views_inc_24h": 125601,
+    "likes_inc_24h": 1467,
+    "lrm_score": 0.25,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "x5jKEm6OqRU",
@@ -31,12 +31,12 @@
     "display_title": "東京真中 - プアプア feat. 重音テト (x5jKEm6OqRU)",
     "channel_title": "東京真中",
     "vocals": "重音テト",
-    "mr": 1.01,
-    "views_inc_24h": 78890,
-    "likes_inc_24h": 849,
-    "lrm_score": 0.24,
+    "mr": 0.97,
+    "views_inc_24h": 75921,
+    "likes_inc_24h": 811,
+    "lrm_score": 0.23,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "ZDfedFXfb3w",
@@ -44,12 +44,12 @@
     "display_title": "『んっあっあっ。』/SLAVE.V-V-R (ZDfedFXfb3w)",
     "channel_title": "SLAVE.V-V-R",
     "vocals": "初音ミク",
-    "mr": 1.03,
-    "views_inc_24h": 47982,
-    "likes_inc_24h": 724,
-    "lrm_score": 3.73,
+    "mr": 0.95,
+    "views_inc_24h": 45821,
+    "likes_inc_24h": 633,
+    "lrm_score": 3.26,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "9ipd8oOsVUE",
@@ -57,12 +57,38 @@
     "display_title": "秘密のクリスマス / 重音テトSV (9ipd8oOsVUE)",
     "channel_title": "佐倉流星",
     "vocals": "重音テト",
-    "mr": 0.78,
-    "views_inc_24h": 46794,
-    "likes_inc_24h": 1025,
-    "lrm_score": 0.25,
+    "mr": 0.99,
+    "views_inc_24h": 45276,
+    "likes_inc_24h": 1031,
+    "lrm_score": 0.29,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
+  },
+  {
+    "video_id": "xS44dwpjWDQ",
+    "title": "[official]マジカル☆ぬこレンレン ver.2025 feat.オワタP(鏡音レン)",
+    "display_title": "[official]マジカル☆ぬこレンレン ver.2025 feat.オワタP(鏡音レン) (xS44dwpjWDQ)",
+    "channel_title": "ガルナ(オワタP)",
+    "vocals": "初音ミク|鏡音リン|鏡音レン|KAITO",
+    "mr": 0.59,
+    "views_inc_24h": 44581,
+    "likes_inc_24h": 1499,
+    "lrm_score": 0.34,
+    "buzz_category": null,
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
+  },
+  {
+    "video_id": "bTZ-7jqt9ho",
+    "title": "bongftah - 地球セール (Earth for Sale) feat. 初音ミク, 重音テト SV",
+    "display_title": "bongftah - 地球セール (Earth for Sale) feat. 初音ミク, 重音テト SV (bTZ-7jqt9ho)",
+    "channel_title": "Bongftah",
+    "vocals": "初音ミク|重音テト",
+    "mr": 0.89,
+    "views_inc_24h": 43522,
+    "likes_inc_24h": 1135,
+    "lrm_score": 0.32,
+    "buzz_category": null,
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "MOTM2Ng_ZOg",
@@ -70,25 +96,12 @@
     "display_title": "ピース / いよわ feat.音街ウナSV2 （Peace / Iyowa feat. Otomachi Una SV2） (MOTM2Ng_ZOg)",
     "channel_title": "いよわ/ iyowa",
     "vocals": "音街ウナ",
-    "mr": 0.84,
-    "views_inc_24h": 37830,
-    "likes_inc_24h": 705,
-    "lrm_score": 0.16,
+    "mr": 0.93,
+    "views_inc_24h": 34826,
+    "likes_inc_24h": 625,
+    "lrm_score": 0.15,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
-  },
-  {
-    "video_id": "z9FZ7sLzLj4",
-    "title": "#魔法少女推活中 / 花隈千冬",
-    "display_title": "#魔法少女推活中 / 花隈千冬 (z9FZ7sLzLj4)",
-    "channel_title": "nogi",
-    "vocals": "花隈千冬",
-    "mr": 1.01,
-    "views_inc_24h": 37235,
-    "likes_inc_24h": 394,
-    "lrm_score": 0.46,
-    "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "3pe2z2-v7JE",
@@ -96,25 +109,12 @@
     "display_title": "Bkun - ナポリタンホテル (feat. 初音ミク) (3pe2z2-v7JE)",
     "channel_title": "Bkun",
     "vocals": "初音ミク",
-    "mr": 0.85,
-    "views_inc_24h": 33492,
-    "likes_inc_24h": 392,
+    "mr": 0.91,
+    "views_inc_24h": 30560,
+    "likes_inc_24h": 361,
     "lrm_score": 0.17,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
-  },
-  {
-    "video_id": "GBGSbH14BlE",
-    "title": "縛 / でんの子P",
-    "display_title": "縛 / でんの子P (GBGSbH14BlE)",
-    "channel_title": "でんの子P",
-    "vocals": "",
-    "mr": 0.95,
-    "views_inc_24h": 29909,
-    "likes_inc_24h": 378,
-    "lrm_score": 5.51,
-    "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "kqj7b59D85Y",
@@ -122,12 +122,25 @@
     "display_title": "雑魚 / 亞北ネル (kqj7b59D85Y)",
     "channel_title": "柊マグネタイト",
     "vocals": "初音ミク|重音テト",
-    "mr": 1.13,
-    "views_inc_24h": 28733,
-    "likes_inc_24h": 384,
-    "lrm_score": 0.49,
+    "mr": 1.08,
+    "views_inc_24h": 30350,
+    "likes_inc_24h": 364,
+    "lrm_score": 0.46,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
+  },
+  {
+    "video_id": "GBGSbH14BlE",
+    "title": "縛 / でんの子P",
+    "display_title": "縛 / でんの子P (GBGSbH14BlE)",
+    "channel_title": "でんの子P",
+    "vocals": "",
+    "mr": 0.92,
+    "views_inc_24h": 27342,
+    "likes_inc_24h": 350,
+    "lrm_score": 5.09,
+    "buzz_category": null,
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "P_CSdxSGfaA",
@@ -135,25 +148,12 @@
     "display_title": "wowaka 『アンノウン・マザーグース』feat. 初音ミク / wowaka - Unknown Mother-Goose (Official Video) ft. Hatsune Miku (P_CSdxSGfaA)",
     "channel_title": "ヒトリエ / wowaka",
     "vocals": "初音ミク",
-    "mr": 1.05,
-    "views_inc_24h": 27024,
-    "likes_inc_24h": 352,
-    "lrm_score": 2.09,
+    "mr": 1.01,
+    "views_inc_24h": 27302,
+    "likes_inc_24h": 290,
+    "lrm_score": 1.72,
     "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
-  },
-  {
-    "video_id": "6ZfpoqjH8Pg",
-    "title": "メタモルヒロイン / かいりきベア feat. 初音ミク",
-    "display_title": "メタモルヒロイン / かいりきベア feat. 初音ミク (6ZfpoqjH8Pg)",
-    "channel_title": "Hatsune Miku",
-    "vocals": "初音ミク",
-    "mr": 0.98,
-    "views_inc_24h": 23592,
-    "likes_inc_24h": 268,
-    "lrm_score": 0.12,
-    "buzz_category": null,
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   },
   {
     "video_id": "7E2UzaP22ZM",
@@ -161,11 +161,37 @@
     "display_title": "[official]マジカル☆ぬこレンレン feat.オワタP(鏡音レン) (7E2UzaP22ZM)",
     "channel_title": "ガルナ(オワタP)",
     "vocals": "初音ミク|鏡音リン|鏡音レン|KAITO",
-    "mr": 1.23,
-    "views_inc_24h": 23102,
-    "likes_inc_24h": 1020,
-    "lrm_score": 294.29,
-    "buzz_category": "🌱 加速中",
-    "updated_at": "2026-12-29T15:35:05.494153+00:00"
+    "mr": 1.09,
+    "views_inc_24h": 25263,
+    "likes_inc_24h": 1076,
+    "lrm_score": 286.25,
+    "buzz_category": null,
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
+  },
+  {
+    "video_id": "Vxvg5Zb1jdM",
+    "title": "Yuta Imai ＆ ど～ぱみん feat. 初音ミク - 天網恢恢 (Official Audio)",
+    "display_title": "Yuta Imai ＆ ど～ぱみん feat. 初音ミク - 天網恢恢 (Official Audio) (Vxvg5Zb1jdM)",
+    "channel_title": "Yuta Imai",
+    "vocals": "初音ミク",
+    "mr": 0.73,
+    "views_inc_24h": 22007,
+    "likes_inc_24h": 700,
+    "lrm_score": 0.46,
+    "buzz_category": null,
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
+  },
+  {
+    "video_id": "IQsWxIdNGRI",
+    "title": "BOSS/KAITO",
+    "display_title": "BOSS/KAITO (IQsWxIdNGRI)",
+    "channel_title": "NIL",
+    "vocals": "KAITO",
+    "mr": 1.65,
+    "views_inc_24h": 3328,
+    "likes_inc_24h": 139,
+    "lrm_score": 2.08,
+    "buzz_category": "🚀 大盛り上がり",
+    "updated_at": "2026-12-30T15:35:06.178924+00:00"
   }
 ]
